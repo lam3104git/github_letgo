@@ -1,4 +1,4 @@
-# github_letgo
+# github_letgo 123123123
 
 github description
 
@@ -12,4 +12,8 @@ Study : Aptech
 
 Code front end with ai 
 
-edit information easy game lan thu n
+edit information easy game lan thu n 
+
+thank you for reading code thank u very much heheheheheh
+
+bye bye see you again 
