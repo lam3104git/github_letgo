@@ -12,4 +12,4 @@ Study : Aptech
 
 Code front end with ai 
 
-edit information easy game 123
+edit information easy game lan thu n
